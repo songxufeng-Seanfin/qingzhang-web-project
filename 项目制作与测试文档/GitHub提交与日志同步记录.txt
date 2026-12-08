@@ -30,6 +30,12 @@
        同步成果：制作日志（记录 01~12）：确立「个人记账 + 宿舍费用分摊 + 数据可视化」方向，明确五个路由视图与第一版采用 localStorage 的取舍。
        纳入文件：项目制作与测试文档/制作日志.txt
 
+  [02] 制作日志记录 02｜技术路线和开发计划整理
+       日志日期：2026-12-08 13:00（UTC+8）
+       提交主题：记录 02｜技术路线和开发计划整理（依据制作日志补录）
+       同步成果：项目 README：Vue 3 / Vite / Vue Router / Element Plus / ECharts / jQuery / localStorage 技术路线、运行方法、页面路由表与项目边界。
+       纳入文件：使用说明与项目介绍/README.md、项目源代码/qingzhang-project/README.md
+
 四、核验方式
   1. 打开 https://github.com/songxufeng-Seanfin/qingzhang-web-project/commits/main 查看按阶段排列的提交记录。
   2. 在本地执行 git log --oneline --stat，可看到每次提交中本台账都被同步更新。
