@@ -54,6 +54,12 @@
        同步成果：首页总览、个人账本、宿舍分摊、数据统计、用户中心五个路由页面组件。
        纳入文件：项目源代码/qingzhang-project/src/pages/DashboardPage.vue、项目源代码/qingzhang-project/src/pages/LedgerPage.vue、项目源代码/qingzhang-project/src/pages/RoomPage.vue、项目源代码/qingzhang-project/src/pages/StatisticsPage.vue、项目源代码/qingzhang-project/src/pages/ProfilePage.vue
 
+  [06] 制作日志记录 06｜本地数据保存与演示账号说明
+       日志日期：2026-12-13 15:00（UTC+8）
+       提交主题：记录 06｜本地数据保存与演示账号说明（依据制作日志补录）
+       同步成果：localStorage 数据读写、演示数据初始化与账单/宿舍成员增删改；演示账号 student / 123456。
+       纳入文件：项目源代码/qingzhang-project/src/utils/storage.js
+
 四、核验方式
   1. 打开 https://github.com/songxufeng-Seanfin/qingzhang-web-project/commits/main 查看按阶段排列的提交记录。
   2. 在本地执行 git log --oneline --stat，可看到每次提交中本台账都被同步更新。
