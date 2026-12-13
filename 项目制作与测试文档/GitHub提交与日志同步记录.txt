@@ -48,6 +48,12 @@
        同步成果：四个公共组件与金额格式化/均摊计算工具；金额以整数「分」保存，均摊余数逐分分配保证总额守恒。
        纳入文件：项目源代码/qingzhang-project/src/components/PageHeader.vue、项目源代码/qingzhang-project/src/components/StatCard.vue、项目源代码/qingzhang-project/src/components/ChartPanel.vue、项目源代码/qingzhang-project/src/components/ScrollTopButton.vue、项目源代码/qingzhang-project/src/utils/format.js、项目源代码/qingzhang-project/src/utils/finance.js
 
+  [05] 制作日志记录 05｜五个功能页面源码整理
+       日志日期：2026-12-13 14:00（UTC+8）
+       提交主题：记录 05｜五个功能页面源码整理（依据制作日志补录）
+       同步成果：首页总览、个人账本、宿舍分摊、数据统计、用户中心五个路由页面组件。
+       纳入文件：项目源代码/qingzhang-project/src/pages/DashboardPage.vue、项目源代码/qingzhang-project/src/pages/LedgerPage.vue、项目源代码/qingzhang-project/src/pages/RoomPage.vue、项目源代码/qingzhang-project/src/pages/StatisticsPage.vue、项目源代码/qingzhang-project/src/pages/ProfilePage.vue
+
 四、核验方式
   1. 打开 https://github.com/songxufeng-Seanfin/qingzhang-web-project/commits/main 查看按阶段排列的提交记录。
   2. 在本地执行 git log --oneline --stat，可看到每次提交中本台账都被同步更新。
