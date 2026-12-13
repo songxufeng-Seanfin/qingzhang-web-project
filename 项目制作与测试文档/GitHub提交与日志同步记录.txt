@@ -36,6 +36,12 @@
        同步成果：项目 README：Vue 3 / Vite / Vue Router / Element Plus / ECharts / jQuery / localStorage 技术路线、运行方法、页面路由表与项目边界。
        纳入文件：使用说明与项目介绍/README.md、项目源代码/qingzhang-project/README.md
 
+  [03] 制作日志记录 03｜Vue 项目源码初版生成
+       日志日期：2026-12-13 12:00（UTC+8）
+       提交主题：记录 03｜Vue 项目源码初版生成（依据制作日志补录）
+       同步成果：项目骨架：应用入口、主布局与侧边导航、五个路由配置、全局样式与动画、依赖清单与 Vite 配置。
+       纳入文件：项目源代码/qingzhang-project/.gitignore、项目源代码/qingzhang-project/index.html、项目源代码/qingzhang-project/package.json、项目源代码/qingzhang-project/package-lock.json、项目源代码/qingzhang-project/vite.config.js、项目源代码/qingzhang-project/src/main.js、项目源代码/qingzhang-project/src/App.vue、项目源代码/qingzhang-project/src/router/index.js、项目源代码/qingzhang-project/src/assets/styles.css
+
 四、核验方式
   1. 打开 https://github.com/songxufeng-Seanfin/qingzhang-web-project/commits/main 查看按阶段排列的提交记录。
   2. 在本地执行 git log --oneline --stat，可看到每次提交中本台账都被同步更新。
