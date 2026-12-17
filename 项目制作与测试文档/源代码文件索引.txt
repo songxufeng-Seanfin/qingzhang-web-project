@@ -1,0 +1,79 @@
+青账 Web 实训项目｜V1.2 源代码文件索引
+
+本版重点优化：全局 CSS 已整理为多行格式；主要页面与业务方法补充中文注释。
+
+
+一、最重要的源代码文件
+
+src/main.js
+- Vue 项目入口。创建 Vue 应用，加载路由、Element Plus、图标和全局 CSS。
+
+src/App.vue
+- 网站主框架。负责左侧导航、顶部区域、页面内容容器和通用布局。
+
+src/router/index.js
+- 页面路由配置。将五个网址路径分别关联到五个 Vue 页面组件。
+
+src/pages/DashboardPage.vue
+- 首页总览。展示本月收入、支出、结余和近期账单。
+
+src/pages/LedgerPage.vue
+- 个人账本。负责新增、编辑、删除账单，以及分类、月份和关键词筛选。
+
+src/pages/RoomPage.vue
+- 宿舍分摊。负责成员增删、共同账单录入、均摊结果和结算状态。
+
+src/pages/StatisticsPage.vue
+- 数据统计。整理个人消费分类、月度收支趋势和宿舍成员分摊图表数据。
+
+src/pages/ProfilePage.vue
+- 用户中心。负责本地演示登录注册、昵称设置、数据导入导出和重置。
+
+src/components/PageHeader.vue
+- 多个页面共用的标题和说明区域。
+
+src/components/StatCard.vue
+- 首页和统计页面可复用的数据卡片。
+
+src/components/ChartPanel.vue
+- ECharts 图表容器，负责初始化、更新尺寸和销毁图表实例。
+
+src/components/ScrollTopButton.vue
+- 回到顶部按钮。jQuery 负责独立的滚动监听和滚动动画。
+
+src/utils/storage.js
+- localStorage 数据读写、演示数据初始化、账单和宿舍成员增删改等方法。
+
+src/utils/finance.js
+- 收支汇总、金额均摊、宿舍成员应付/已付/待付金额和统计图表数据计算。
+
+src/utils/format.js
+- 金额、日期、编号格式化；内部金额使用整数“分”计算。
+
+src/assets/styles.css
+- 全局颜色、布局、卡片、表格、弹窗、响应式样式和动画；V1.2 已整理为分区、多行格式。
+
+二、项目配置文件（不是 node_modules）
+
+index.html
+- 页面 HTML 入口，提供 Vue 应用挂载位置。
+
+package.json
+- 项目名称、依赖清单和 npm 命令。它不是依赖安装目录；运行项目需要它来知道安装哪些库。
+
+vite.config.js
+- Vite 构建工具配置，用于开发和打包 Vue 单文件组件。
+
+三、提交时应该保留/不应该打包的内容
+
+应该保留：src/、index.html、package.json、vite.config.js、README.md、docs/。
+不应该打包：node_modules/、dist/、npm 缓存、操作系统临时文件、编辑器缓存。
+
+四、运行提示
+
+因为项目使用 `.vue` 单文件组件，不能直接双击 index.html。Windows PowerShell 可使用：
+npm.cmd install
+npm.cmd run dev
+
+构建检查：
+npm.cmd run build
