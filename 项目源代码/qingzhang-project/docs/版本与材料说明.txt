@@ -1,0 +1,19 @@
+青账 Web 实训项目 V1.2.1 修复版说明
+
+1. 本包是 V1.2 的源码修复版，版本号为 1.2.1。
+2. 本轮只修复宿舍成员删除时可能改写历史账单的问题，没有升级或新增第三方依赖。
+3. 历史账单曾引用的成员（参与人、付款人或结算人）不允许直接删除；未关联历史账单的成员仍可删除。
+4. 本包包含完整项目源码、专项测试和修复记录，不包含 node_modules、dist 和旧版截图。
+5. 原 V1.2 的 21 张验收截图、原 WorkBuddy 报告和原始验收材料均保留在用户之前的《青账_V1.2_最终验收材料包.zip》中，不应覆盖。
+6. V1.2.1 的浏览器回归测试尚待 WorkBuddy 执行，重点见 docs/WorkBuddy修复后回归测试.txt。
+
+运行：
+  npm.cmd install
+  npm.cmd run dev
+
+专项测试：
+  node tests/roomMembers.test.mjs
+  npm.cmd run test:room-members
+
+生产构建：
+  npm.cmd run build

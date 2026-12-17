@@ -90,6 +90,12 @@
        同步成果：V1.2 初始验收截图 21 张（环境版本、依赖安装、Vite 启动、五个页面、登录注册校验、动画与响应式、生产构建）；100 元由 3 人均摊验证为 33.34/33.33/33.33。
        纳入文件：测试截图/V1.2_初始验收截图
 
+  [12] 制作日志记录 12｜宿舍成员删除历史数据保护修复
+       日志日期：2026-12-17 17:40（UTC+8）
+       提交主题：记录 12｜宿舍成员删除历史数据保护修复（依据制作日志补录）
+       同步成果：V1.2.1 修复：历史账单关联成员禁止删除、10 项 Node.js 专项测试、修复与回归测试记录，以及 11 张浏览器回归截图（docs 与测试截图各一套）。
+       纳入文件：项目源代码/qingzhang-project/src/utils/roomMembers.js、项目源代码/qingzhang-project/tests/roomMembers.test.mjs、项目源代码/qingzhang-project/docs/V1.2.1修复记录.md、项目源代码/qingzhang-project/docs/V1.2.1回归测试记录.md、项目源代码/qingzhang-project/docs/WorkBuddy修复后回归测试.txt、项目源代码/qingzhang-project/docs/修复后截图清单.md、项目源代码/qingzhang-project/docs/版本与材料说明.txt、项目源代码/qingzhang-project/docs/screenshots、测试截图/V1.2.1_修复后截图
+
 四、核验方式
   1. 打开 https://github.com/songxufeng-Seanfin/qingzhang-web-project/commits/main 查看按阶段排列的提交记录。
   2. 在本地执行 git log --oneline --stat，可看到每次提交中本台账都被同步更新。
