@@ -96,6 +96,12 @@
        同步成果：V1.2.1 修复：历史账单关联成员禁止删除、10 项 Node.js 专项测试、修复与回归测试记录，以及 11 张浏览器回归截图（docs 与测试截图各一套）。
        纳入文件：项目源代码/qingzhang-project/src/utils/roomMembers.js、项目源代码/qingzhang-project/tests/roomMembers.test.mjs、项目源代码/qingzhang-project/docs/V1.2.1修复记录.md、项目源代码/qingzhang-project/docs/V1.2.1回归测试记录.md、项目源代码/qingzhang-project/docs/WorkBuddy修复后回归测试.txt、项目源代码/qingzhang-project/docs/修复后截图清单.md、项目源代码/qingzhang-project/docs/版本与材料说明.txt、项目源代码/qingzhang-project/docs/screenshots、测试截图/V1.2.1_修复后截图
 
+  [13] 制作日志记录 13｜建立 GitHub 仓库并补录上传
+       日志日期：2026-12-18 11:39（UTC+8）
+       提交主题：记录 13｜建立 GitHub 仓库并补录上传（依据制作日志补录）
+       同步成果：在 GitHub 建立公开仓库，把上述 12 个阶段的源码、日志、测试截图与本台账统一推送，形成可核验的开发过程留痕。
+       纳入文件：本台账（本阶段无新增交付文件）
+
 四、核验方式
   1. 打开 https://github.com/songxufeng-Seanfin/qingzhang-web-project/commits/main 查看按阶段排列的提交记录。
   2. 在本地执行 git log --oneline --stat，可看到每次提交中本台账都被同步更新。
