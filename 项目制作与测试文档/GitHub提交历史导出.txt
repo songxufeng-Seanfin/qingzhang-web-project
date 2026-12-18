@@ -1,0 +1,172 @@
+﻿青账项目｜GitHub 提交历史导出（git log --stat 全文）
+==================================================================
+
+仓库：https://github.com/songxufeng-Seanfin/qingzhang-web-project/commits/main
+分支：main ｜ 署名：宋旭峰 <353242100+songxufeng-Seanfin@users.noreply.github.com>
+说明：本文件是 2026-12-18 从本地仓库导出的提交历史快照，逐条列出每次提交的
+      日期、提交说明与文件级改动清单，供离线查阅；与 GitHub Commits 页内容一致。
+      下方每次提交里出现的「GitHub提交与日志同步记录.txt」，即制作日志随改动
+      同步进版本库的可查证据。导出之后新增的同步提交请在仓库 Commits 页查看。
+
+──────────────────────────────────────────────────────────────
+提交 62c5082  |  2026-12-08 12:00 (UTC+8)  |  作者 宋旭峰 <353242100+songxufeng-Seanfin@users.noreply.github.com>
+记录 01｜选题确定与课程要求核对（依据制作日志补录）
+
+ 项目制作与测试文档/GitHub提交与日志同步记录.txt |  41 ++++++
+ 项目制作与测试文档/制作日志.txt                 | 163 ++++++++++++++++++++++++
+ 2 files changed, 204 insertions(+)
+──────────────────────────────────────────────────────────────
+提交 22eb0ae  |  2026-12-08 13:00 (UTC+8)  |  作者 宋旭峰 <353242100+songxufeng-Seanfin@users.noreply.github.com>
+记录 02｜技术路线和开发计划整理（依据制作日志补录）
+
+ 使用说明与项目介绍/README.md                    | 143 ++++++++++++++++++++++++
+ 项目制作与测试文档/GitHub提交与日志同步记录.txt |   6 +
+ 项目源代码/qingzhang-project/README.md          | 143 ++++++++++++++++++++++++
+ 3 files changed, 292 insertions(+)
+──────────────────────────────────────────────────────────────
+提交 3d04aaa  |  2026-12-13 12:00 (UTC+8)  |  作者 宋旭峰 <353242100+songxufeng-Seanfin@users.noreply.github.com>
+记录 03｜Vue 项目源码初版生成（依据制作日志补录）
+
+ 项目制作与测试文档/GitHub提交与日志同步记录.txt    |    6 +
+ 项目源代码/qingzhang-project/.gitignore            |    6 +
+ 项目源代码/qingzhang-project/index.html            |   14 +
+ 项目源代码/qingzhang-project/package-lock.json     | 1595 ++++++++++++++++++++
+ 项目源代码/qingzhang-project/package.json          |   24 +
+ 项目源代码/qingzhang-project/src/App.vue           |   69 +
+ 项目源代码/qingzhang-project/src/assets/styles.css | 1328 ++++++++++++++++
+ 项目源代码/qingzhang-project/src/main.js           |   15 +
+ 项目源代码/qingzhang-project/src/router/index.js   |   23 +
+ 项目源代码/qingzhang-project/vite.config.js        |    8 +
+ 10 files changed, 3088 insertions(+)
+──────────────────────────────────────────────────────────────
+提交 b9a47a7  |  2026-12-13 13:00 (UTC+8)  |  作者 宋旭峰 <353242100+songxufeng-Seanfin@users.noreply.github.com>
+记录 04｜公共组件和业务工具整理（依据制作日志补录）
+
+ 项目制作与测试文档/GitHub提交与日志同步记录.txt    |  6 ++
+ .../src/components/ChartPanel.vue                  | 38 +++++++++++++
+ .../src/components/PageHeader.vue                  | 16 ++++++
+ .../src/components/ScrollTopButton.vue             | 31 ++++++++++
+ .../qingzhang-project/src/components/StatCard.vue  | 22 ++++++++
+ 项目源代码/qingzhang-project/src/utils/finance.js  | 66 ++++++++++++++++++++++
+ 项目源代码/qingzhang-project/src/utils/format.js   | 38 +++++++++++++
+ 7 files changed, 217 insertions(+)
+──────────────────────────────────────────────────────────────
+提交 5e7e957  |  2026-12-13 14:00 (UTC+8)  |  作者 宋旭峰 <353242100+songxufeng-Seanfin@users.noreply.github.com>
+记录 05｜五个功能页面源码整理（依据制作日志补录）
+
+ 项目制作与测试文档/GitHub提交与日志同步记录.txt    |   6 +
+ .../qingzhang-project/src/pages/DashboardPage.vue  |  71 +++++++++
+ .../qingzhang-project/src/pages/LedgerPage.vue     | 124 ++++++++++++++++
+ .../qingzhang-project/src/pages/ProfilePage.vue    | 113 +++++++++++++++
+ .../qingzhang-project/src/pages/RoomPage.vue       | 161 +++++++++++++++++++++
+ .../qingzhang-project/src/pages/StatisticsPage.vue |  58 ++++++++
+ 6 files changed, 533 insertions(+)
+──────────────────────────────────────────────────────────────
+提交 abcfd37  |  2026-12-13 15:00 (UTC+8)  |  作者 宋旭峰 <353242100+songxufeng-Seanfin@users.noreply.github.com>
+记录 06｜本地数据保存与演示账号说明（依据制作日志补录）
+
+ 项目制作与测试文档/GitHub提交与日志同步记录.txt   |   6 +
+ 项目源代码/qingzhang-project/src/utils/storage.js | 184 ++++++++++++++++++++++
+ 2 files changed, 190 insertions(+)
+──────────────────────────────────────────────────────────────
+提交 e961f7a  |  2026-12-13 16:00 (UTC+8)  |  作者 宋旭峰 <353242100+songxufeng-Seanfin@users.noreply.github.com>
+记录 07｜本机运行方式排错（依据制作日志补录）
+
+ 使用说明与项目介绍/青账_网站进入及使用方法说明.txt | 163 +++++++++++++++++++++
+ 项目制作与测试文档/GitHub提交与日志同步记录.txt    |   6 +
+ 2 files changed, 169 insertions(+)
+──────────────────────────────────────────────────────────────
+提交 1bfbdc3  |  2026-12-14 12:00 (UTC+8)  |  作者 宋旭峰 <353242100+songxufeng-Seanfin@users.noreply.github.com>
+记录 08｜网站使用说明和代码介绍整理（依据制作日志补录）
+
+ 使用说明与项目介绍/青账_网站组成部分及代码说明.txt | 264 +++++++++++++++++++++
+ 项目制作与测试文档/GitHub提交与日志同步记录.txt    |   6 +
+ 2 files changed, 270 insertions(+)
+──────────────────────────────────────────────────────────────
+提交 9ff9642  |  2026-12-17 12:00 (UTC+8)  |  作者 宋旭峰 <353242100+songxufeng-Seanfin@users.noreply.github.com>
+记录 09｜源码包和过程证据补充（依据制作日志补录）
+
+ 项目制作与测试文档/GitHub提交与日志同步记录.txt |   6 +
+ 项目制作与测试文档/源代码文件索引.txt           |  79 +++++++
+ 项目源代码/qingzhang-project/docs/制作日志.md   | 262 ++++++++++++++++++++++++
+ 3 files changed, 347 insertions(+)
+──────────────────────────────────────────────────────────────
+提交 7e9f36f  |  2026-12-17 13:00 (UTC+8)  |  作者 宋旭峰 <353242100+songxufeng-Seanfin@users.noreply.github.com>
+记录 10｜V1.2 源码可读性优化（依据制作日志补录）
+
+ 项目制作与测试文档/GitHub提交与日志同步记录.txt | 6 ++++++
+ 1 file changed, 6 insertions(+)
+──────────────────────────────────────────────────────────────
+提交 bea542a  |  2026-12-17 15:30 (UTC+8)  |  作者 宋旭峰 <353242100+songxufeng-Seanfin@users.noreply.github.com>
+记录 11｜V1.2 本机运行验收、功能测试与截图采集（依据制作日志补录）
+
+ 测试截图/V1.2_初始验收截图/00-source-folder.png        | Bin 0 -> 22049 bytes
+ 测试截图/V1.2_初始验收截图/01-node-npm-version.png     | Bin 0 -> 7595 bytes
+ 测试截图/V1.2_初始验收截图/02-npm-install.png          | Bin 0 -> 14815 bytes
+ 测试截图/V1.2_初始验收截图/03-vite-start.png           | Bin 0 -> 13562 bytes
+ 测试截图/V1.2_初始验收截图/04-dashboard.png            | Bin 0 -> 220405 bytes
+ 测试截图/V1.2_初始验收截图/05-ledger-list.png          | Bin 0 -> 118462 bytes
+ 测试截图/V1.2_初始验收截图/06-ledger-add.png           | Bin 0 -> 109473 bytes
+ 测试截图/V1.2_初始验收截图/07-ledger-edit.png          | Bin 0 -> 118604 bytes
+ 测试截图/V1.2_初始验收截图/08-ledger-delete.png        | Bin 0 -> 128099 bytes
+ 测试截图/V1.2_初始验收截图/09-ledger-filter.png        | Bin 0 -> 94340 bytes
+ 测试截图/V1.2_初始验收截图/10-room-members.png         | Bin 0 -> 177407 bytes
+ 测试截图/V1.2_初始验收截图/11-room-bill-add.png        | Bin 0 -> 139377 bytes
+ 测试截图/V1.2_初始验收截图/12-room-split-result.png    | Bin 0 -> 171096 bytes
+ 测试截图/V1.2_初始验收截图/13-room-settlement.png      | Bin 0 -> 171445 bytes
+ 测试截图/V1.2_初始验收截图/14-statistics.png           | Bin 0 -> 117892 bytes
+ 测试截图/V1.2_初始验收截图/15-profile.png              | Bin 0 -> 132670 bytes
+ 测试截图/V1.2_初始验收截图/16-login.png                | Bin 0 -> 134181 bytes
+ 测试截图/V1.2_初始验收截图/17-register-validation.png  | Bin 0 -> 143172 bytes
+ 测试截图/V1.2_初始验收截图/18-transition-animation.png | Bin 0 -> 92301 bytes
+ 测试截图/V1.2_初始验收截图/19-responsive-layout.png    | Bin 0 -> 214744 bytes
+ 测试截图/V1.2_初始验收截图/20-build-success.png        | Bin 0 -> 29197 bytes
+ 项目制作与测试文档/GitHub提交与日志同步记录.txt        |   6 ++++++
+ 22 files changed, 6 insertions(+)
+──────────────────────────────────────────────────────────────
+提交 9b10186  |  2026-12-17 17:40 (UTC+8)  |  作者 宋旭峰 <353242100+songxufeng-Seanfin@users.noreply.github.com>
+记录 12｜宿舍成员删除历史数据保护修复（依据制作日志补录）
+
+ .../v1.2.1-01-history-member-blocked.png           | Bin 0 -> 163458 bytes
+ .../v1.2.1-02-history-bills-unchanged.png          | Bin 0 -> 153419 bytes
+ .../v1.2.1-03-new-member-added.png                 | Bin 0 -> 156140 bytes
+ .../v1.2.1-04-unlinked-member-removed.png          | Bin 0 -> 156276 bytes
+ .../v1.2.1-05-register-success.png                 | Bin 0 -> 135145 bytes
+ .../V1.2.1_修复后截图/v1.2.1-06-login-success.png  | Bin 0 -> 135295 bytes
+ .../V1.2.1_修复后截图/v1.2.1-07-json-export.png    | Bin 0 -> 135879 bytes
+ .../V1.2.1_修复后截图/v1.2.1-08-json-import.png    | Bin 0 -> 136239 bytes
+ .../V1.2.1_修复后截图/v1.2.1-09-chart-update.png   | Bin 0 -> 117667 bytes
+ .../V1.2.1_修复后截图/v1.2.1-10-build-success.png  | Bin 0 -> 29292 bytes
+ .../V1.2.1_修复后截图/v1.2.1-11-empty-state.png    | Bin 0 -> 114922 bytes
+ 项目制作与测试文档/GitHub提交与日志同步记录.txt    |   6 ++
+ .../qingzhang-project/docs/V1.2.1修复记录.md       |  27 +++++
+ .../qingzhang-project/docs/V1.2.1回归测试记录.md   | 114 +++++++++++++++++++++
+ .../docs/WorkBuddy修复后回归测试.txt               |  35 +++++++
+ .../v1.2.1-01-history-member-blocked.png           | Bin 0 -> 163458 bytes
+ .../v1.2.1-02-history-bills-unchanged.png          | Bin 0 -> 153419 bytes
+ .../screenshots/v1.2.1-03-new-member-added.png     | Bin 0 -> 156140 bytes
+ .../v1.2.1-04-unlinked-member-removed.png          | Bin 0 -> 156276 bytes
+ .../screenshots/v1.2.1-05-register-success.png     | Bin 0 -> 135145 bytes
+ .../docs/screenshots/v1.2.1-06-login-success.png   | Bin 0 -> 135295 bytes
+ .../docs/screenshots/v1.2.1-07-json-export.png     | Bin 0 -> 135879 bytes
+ .../docs/screenshots/v1.2.1-08-json-import.png     | Bin 0 -> 136239 bytes
+ .../docs/screenshots/v1.2.1-09-chart-update.png    | Bin 0 -> 117667 bytes
+ .../docs/screenshots/v1.2.1-10-build-success.png   | Bin 0 -> 29292 bytes
+ .../docs/screenshots/v1.2.1-11-empty-state.png     | Bin 0 -> 114922 bytes
+ .../qingzhang-project/docs/修复后截图清单.md       |  12 +++
+ .../qingzhang-project/docs/版本与材料说明.txt      |  19 ++++
+ .../qingzhang-project/src/utils/roomMembers.js     |  57 +++++++++++
+ .../qingzhang-project/tests/roomMembers.test.mjs   |  86 ++++++++++++++++
+ 30 files changed, 356 insertions(+)
+──────────────────────────────────────────────────────────────
+提交 367d8b2  |  2026-12-18 11:39 (UTC+8)  |  作者 宋旭峰 <353242100+songxufeng-Seanfin@users.noreply.github.com>
+记录 13｜建立 GitHub 仓库并补录上传（依据制作日志补录）
+
+ 项目制作与测试文档/GitHub提交与日志同步记录.txt | 6 ++++++
+ 1 file changed, 6 insertions(+)
+──────────────────────────────────────────────────────────────
+提交 e51b505  |  2026-12-18 11:41 (UTC+8)  |  作者 宋旭峰 <353242100+songxufeng-Seanfin@users.noreply.github.com>
+记录 14｜交付压缩包内另存同步台账（2026-12-18 实际完成）
+
+ 项目制作与测试文档/GitHub提交与日志同步记录.txt | 15 ++++++++++++++-
+ 1 file changed, 14 insertions(+), 1 deletion(-)
